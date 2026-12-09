@@ -50,11 +50,12 @@ Mullins says application development, DBA, and data architecture teams aren't di
 - **Data minimization:** collecting only what's needed for business purposes.
 - **Privacy by design:** building privacy in from the start, not as an afterthought.
 - **Metadata management:** metadata describes data (type, length, description, and so on), and without it you can't match your business data to the regulations that govern how it's used and protected.
+- Mullins closes by saying regulatory compliance is an imperative for organizations "to not only meet legal requirements but also to build trust with their customers and safeguard their valuable data assets."
 
 ## Key terms
 
 - **Regulatory compliance:** following the laws and rules that apply to your operations.
-- **Data subject rights:** an individual's rights to access, correct, or erase their data.
+- **Data subject rights:** rights that regulations often grant individuals to access, correct, or erase their data.
 - **Database auditing:** recording access to and changes in database objects.
 - **Data minimization:** collecting only the data needed.
 - **Privacy by design:** planning for privacy from the start of a system.
@@ -63,7 +64,7 @@ Mullins says application development, DBA, and data architecture teams aren't di
 ## Reflection questions
 
 **How do GDPR and HIPAA influence how data is structured and secured?**
-Mullins says GDPR requires strict controls on processing and storing personal data, and compliance involves consent management, data subject rights, and breach reporting. HIPAA sets strict security and privacy standards for healthcare data and can require documenting everyone who even looked at a patient's information. Taken together, that points to databases that track consent, support access, correction, and erasure requests, and keep detailed audit records. He also lists encryption and access control as core protections.
+Mullins says GDPR requires strict controls on processing and storing personal data, and compliance involves consent management, data subject rights, and breach reporting. HIPAA says providers "must protect individual's health care information, even to the point of being able to document everyone who even so much as looked at their information." Mullins doesn't say directly how GDPR or HIPAA change how data is structured, but he lists consent management, data subject rights, and database auditing as places where privacy rules meet database management, which suggests databases that can record consent, handle access, correction, and erasure requests, and keep detailed audit records. He also lists encryption and access control as core protections.
 
 **What are the most important compliance features a database should support?**
 From his list of where privacy and databases meet: encryption in transit and at rest, access control over viewing, editing, and deleting, consent management, retention and deletion policies, efficient handling of data subject requests, breach reporting, and database auditing with detailed records. His best practices add data mapping and metadata, so the organization knows where sensitive data is and which rules apply to it.
