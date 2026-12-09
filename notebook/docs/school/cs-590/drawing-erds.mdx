@@ -1,0 +1,69 @@
+---
+title: "How to Draw Entity Relationship Diagrams (ERDs) (Gliffy)"
+sidebar_label: Drawing ERDs
+sidebar_position: 4
+tags: [cs-590, erd, entity-relationship-diagram, cardinality, data-modeling]
+date: 2026-12-09
+custom_edit_url: null
+---
+
+# How to Draw Entity Relationship Diagrams (ERDs) (Gliffy)
+
+> **Source:** Gliffy. (2025, August 15). *How to draw entity relationship diagrams (ERDs)*. Gliffy Blog. [https://www.gliffy.com/blog/how-to-draw-an-entity-relationship-diagram](https://www.gliffy.com/blog/how-to-draw-an-entity-relationship-diagram)
+>
+> **Saved via:** CS-590 Module One required reading. Summary written from the article text.
+
+## TL;DR
+
+Gliffy calls ER diagrams the standardized way to draw a database's structure. An ERD is built from four components: entities, attributes, relationships, and lines of cardinality. The article gives a four-step process for drawing one and shows how to generate an ERD from Mermaid text code.
+
+## What an ERD is
+
+An ERD "is a type of flowchart that helps you visualize the structure of a database by showing how its entities relate to and interact with one another." Gliffy calls it "a key tool in database design and data modeling" that reflects "real-world processes and relationships."
+
+## Why make one
+
+- **Documenting existing databases:** helps with "more effective troubleshooting and expansion efforts."
+- **Designing a new database:** ERDs help you "organize your ideas during the requirements-gathering stage, gain stakeholder approval, and ensure that there are no flaws in your design before you begin to build."
+
+## Core components
+
+| Component | What it is | Shape |
+| --- | --- | --- |
+| Entities | "The foundation" of an ERD, and the "nouns" of the diagram | Rectangles |
+| Attributes | Properties of entities that describe the data the entity includes | Listed inside the entity rectangle, or drawn as ovals connected to it |
+| Relationships | How entities act on one another; the "verbs" of the diagram | Diamonds |
+| Lines of cardinality | "The numerical values of the relationships between two entities or entity sets" | Different markings per relationship type; one-to-many is "traditionally represented by a crow's foot line" |
+
+## Step by step
+
+1. **Identify your database's entities.** Draw each as a rectangle, spaced apart so there's room for attributes and relationships.
+2. **Add attributes to each entity.** Each entity should have at least one. The article draws each attribute in its own oval, connected to its entity with a solid line.
+3. **Represent relationships between entities.** Ask, "What does [entity one] do with [entity two]?" The article's example: a customer *purchases* a phone, the cell service *creates* a bill, and the customer *pays* that bill. Relationships go in diamonds between the two entities.
+4. **Add cardinality to every relationship.** Cardinality is "a simple notation that tells your ERD reader at a glance how many connections exist between two connected entities (zero, one, many, or some combination of these)." Example: a customer can purchase *one or many* phones, and the customer pays *one* bill.
+
+Cardinality notation the article lists:
+
+- **One to one:** a line with a dash on each end.
+- **One to many:** a crow's foot line.
+- **Many to many:** a double crow's foot line.
+
+## ERDs from code
+
+Gliffy has a Mermaid diagram editor where you describe the ERD in text and paste it in to generate the diagram. Its sample code models passengers, bookings, airports, flights, and aircraft, with lines like `Passenger` to `Booking` labeled "Makes" and entity blocks listing attributes such as `int PassengerID` and `string FirstName`.
+
+## Key terms
+
+- **Entity:** a thing in the database, drawn as a rectangle.
+- **Attribute:** a property of an entity.
+- **Relationship:** a verb connecting two entities, drawn as a diamond.
+- **Cardinality:** how many connections exist between two entities (zero, one, many, or a combination).
+- **Crow's foot:** the traditional symbol for the "many" side of a relationship.
+
+## Reflection questions
+
+**How can drawing an ERD identify issues before implementation?**
+Gliffy says that when designing a new database, ERDs help you "ensure that there are no flaws in your design before you begin to build." The four steps have you name every entity, give each one at least one attribute, work out how each entity relates to the others, and set the cardinality of every relationship. Laying all of that out in a diagram makes the design visible to you and to stakeholders before you build.
+
+**What are the core components of an ERD?**
+The article lists four: entities (rectangles, the "nouns"), attributes (listed in the rectangle or drawn as ovals), relationships (diamonds, the "verbs"), and lines of cardinality (markings like the crow's foot that show one-to-one, one-to-many, or many-to-many).

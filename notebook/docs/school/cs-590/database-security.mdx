@@ -1,0 +1,73 @@
+---
+title: "What Is Database Security? (IBM)"
+sidebar_label: Database security
+sidebar_position: 1
+tags: [cs-590, database-security, encryption, access-control, compliance]
+date: 2026-12-09
+custom_edit_url: null
+---
+
+# What Is Database Security? (IBM)
+
+> **Source:** IBM. *What is database security?* IBM Think. n.d. [https://www.ibm.com/think/topics/database-security](https://www.ibm.com/think/topics/database-security)
+>
+> **Saved via:** CS-590 Module One required reading. Summary written from the article text.
+
+## TL;DR
+
+Database security is the set of tools, controls, and measures that keep a database confidential, intact, and available. The article covers the common threats and the practices that counter them, like limiting access, encrypting data, and auditing activity. Because databases are reachable over a network, protection has to extend well beyond the database itself.
+
+## What it is
+
+- Database security protects confidentiality, integrity, and availability. Confidentiality "is the element that's compromised in most data breaches."
+- It covers the data, the DBMS, associated applications, the physical or virtual server and its hardware, and the network used to reach the database.
+- Security works against usability. This paradox "is sometimes referred to as Anderson's Rule."
+
+## Why it matters
+
+A data breach "is a failure to maintain the confidentiality of data in a database." The harm can include lost intellectual property, damage to brand reputation, interrupted business continuity, costs of repair and customer notification, and fines for noncompliance with regulations like Sarbanes-Oxley, PCI DSS, HIPAA, and GDPR. (The article spells the first one "Sarbannes-Oxley Act (SAO)".)
+
+## Common threats
+
+- **Insider threats:** malicious insiders, negligent insiders, or infiltrators (outsiders who get credentials through something like phishing). The article calls these "among the most common causes of database security breaches," often because too many employees have privileged access.
+- **Human error:** accidents, weak passwords, password sharing. The article links a figure of "nearly half (49%) of all reported data breaches."
+- **Unpatched database software vulnerabilities.**
+- **SQL or NoSQL injection:** attack strings inserted into queries through web apps or HTTP headers.
+- **Buffer overflow:** writing more data to a fixed-length memory block than it holds.
+- **Malware**, which can arrive through any endpoint on the network.
+- **Attacks on backups** that aren't protected as strictly as the database.
+- **DoS and DDoS attacks** that flood the server with requests.
+
+Growing data volumes, infrastructure sprawl, and stricter regulations make these worse.
+
+## Best practices
+
+- **Physical security:** a secure, climate-controlled server location.
+- **Access controls:** the fewest users possible, with the minimum permissions they need, for both the database and the network.
+- **User account and device security:** know who accesses the database, when, and how, and secure connecting devices.
+- **Encryption:** protect all data, including credentials, at rest and in transit.
+- **Patching:** use the latest database software and apply patches promptly.
+- **Application and web server security:** ongoing testing for anything that talks to the database.
+- **Backup security:** controls as strict as the database's own.
+- **Auditing:** log logins and operations on sensitive data, and audit regularly.
+
+## Controls, policies, and tools
+
+The article sorts controls into **administrative** (installation, change, configuration), **preventive** (access, encryption, tokenization, masking), and **detective** (activity monitoring and data loss prevention). Policies should support business goals, and someone should own maintaining and auditing the controls.
+
+For tools, it lists four capabilities: discovery and classification, data activity monitoring, encryption and tokenization, and risk analysis.
+
+## Key terms
+
+- **Confidentiality, integrity, availability:** what database security preserves.
+- **Anderson's Rule:** the tradeoff between usability and security.
+- **Insider threat:** a threat from someone with privileged access.
+- **Auditing:** recording logins and operations on sensitive data for review.
+
+## Reflection questions
+
+**Why is database security essential to risk management and regulatory compliance?**
+A breach means confidentiality failed, and the article lists noncompliance fines under Sarbanes-Oxley, PCI DSS, HIPAA, and GDPR as one of the consequences. It also ties controls to compliance directly: discovery tools "are often required to conform to regulatory compliance mandates," and monitoring should produce "the reports you need to meet compliance requirements."
+
+**How do encryption and access control strengthen protection?**
+The article says that "upon a breach, encryption offers a final line of defense against compromise." It recommends encrypting all data, including credential data, at rest and in transit. Access control limits who can reach the data at all, to the fewest users with the minimum permissions. That matters because the article ties insider threats to too many employees holding privileged access.
