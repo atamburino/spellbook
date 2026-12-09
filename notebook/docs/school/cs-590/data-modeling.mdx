@@ -1,0 +1,79 @@
+---
+title: "What Is Data Modeling? (IBM)"
+sidebar_label: Data modeling
+sidebar_position: 3
+tags: [cs-590, data-modeling, conceptual-model, logical-model, physical-model, normalization]
+date: 2026-12-09
+custom_edit_url: null
+---
+
+# What Is Data Modeling? (IBM)
+
+> **Source:** IBM. (2024, December 17). *What is data modeling?* IBM Think. [https://www.ibm.com/think/topics/data-modeling](https://www.ibm.com/think/topics/data-modeling)
+>
+> **Saved via:** CS-590 Module One required reading. Summary written from the article text.
+
+## TL;DR
+
+Data modeling builds a visual representation of an information system to show what data it uses and how that data connects. Models go from abstract to concrete: conceptual, then logical, then physical. The article also covers a six-step process, the main model types, benefits, and tools.
+
+## What data modeling is
+
+- It's "the process of creating a visual representation of either a whole information system or parts of it to communicate connections between data points and structures."
+- It shows the types of data stored, their relationships, how they're grouped, and their formats and attributes. Models are built around business needs gathered from stakeholders.
+- Ideally, models are "living documents that evolve along with changing business needs."
+
+## Three levels of models
+
+| Model | Also called | Detail level | What it includes |
+| --- | --- | --- | --- |
+| Conceptual | Domain models | Most abstract | Entity classes, their characteristics and constraints, relationships, and relevant security and data integrity requirements. Created while gathering initial requirements. Notation is typically simple. |
+| Logical | | Middle | More detail, following a formal notation that shows attributes like data types and lengths and the relationships among entities. No technical system requirements. Often skipped in agile or DevOps work. |
+| Physical | | Least abstract | A schema for how data is physically stored, including associative tables and the primary and foreign keys. Can include DBMS-specific properties like performance tuning. |
+
+## The data modeling process
+
+A general iterative workflow:
+
+1. **Identify the entities:** the things, events, or concepts in the data set, each cohesive and distinct.
+2. **Identify the key properties of each entity:** its attributes, like a customer's name and phone number.
+3. **Identify relationships among entities:** the article says these "are documented through unified modeling language (UML)."
+4. **Map attributes to entities completely** so the model reflects how the business will use the data.
+5. **Assign keys and decide on normalization,** balancing less redundancy against performance.
+6. **Finalize and validate,** then repeat as business needs change.
+
+In normalization, "numerical identifiers, called keys, are assigned to groups of data to represent relationships between them without repeating the data." It "reduces the amount of storage space a database requires, but it can come at the cost of query performance."
+
+## Types of data models
+
+- **Hierarchical:** one-to-many relationships in a tree (IBM's IMS, introduced in 1966).
+- **Relational:** proposed by E.F. Codd in 1970. Data is joined through tables, often with SQL.
+- **Entity-relationship (ER):** formal diagrams of relationships between entities.
+- **Object-oriented:** objects grouped in class hierarchies.
+- **Dimensional:** developed by Ralph Kimball to speed up retrieval for analytics in data warehouses, and used across OLAP systems. It adds redundancy to make reporting easier. Includes the star schema (facts surrounded by dimensions) and the snowflake schema (extra layers of dimensions).
+
+## Benefits and tools
+
+Listed benefits include fewer development errors, more consistent documentation and design, better performance, easier data mapping, better communication between developers and BI teams, and faster design at all three levels.
+
+Tools named: erwin Data Modeler, Enterprise Architect, ER/Studio, and the open source Open ModelSphere.
+
+## Key terms
+
+- **Entity:** a thing, event, or concept represented in the data.
+- **Attribute:** a property that describes an entity.
+- **Normalization:** organizing data with keys to represent relationships without repeating data.
+- **Primary and foreign keys:** specified in the physical model to maintain relationships.
+- **Star and snowflake schemas:** dimensional models for analytics.
+
+## Reflection questions
+
+**What are the differences between conceptual, logical, and physical models?**
+They differ by how abstract they are. The conceptual model is the high-level view of what the system contains, how it's organized, and which business rules apply. The logical model adds detail through a formal notation, including attributes, data types, and lengths, but no technical system requirements. The physical model is a schema that can be implemented in a relational database, with associative tables, primary and foreign keys, and possibly DBMS-specific properties.
+
+**How does modeling improve governance and decisions?**
+The article says data modeling uses "standardized schemas and formal techniques," which gives a "common, consistent and predictable way of defining and managing data resources across an organization." Conceptual models include entity classes, their characteristics and constraints, the relationships between them, and "relevant security and data integrity requirements." The article says "These elements collectively define how data is structured and governed within the model." On decisions, it says data models "play an important role in supporting business processes and planning IT architecture and strategy."
+
+## References
+
+IBM. (2024, December 17). *What is data modeling?* https://www.ibm.com/think/topics/data-modeling

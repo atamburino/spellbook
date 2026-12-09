@@ -1,0 +1,74 @@
+---
+title: "Data Privacy Regulations and Database Compliance: An Overview (Mullins)"
+sidebar_label: Privacy regulations and compliance
+sidebar_position: 2
+tags: [cs-590, data-privacy, regulatory-compliance, gdpr, hipaa, database-auditing]
+date: 2026-12-09
+custom_edit_url: null
+---
+
+# Data Privacy Regulations and Database Compliance: An Overview (Mullins)
+
+> **Source:** Mullins, C. (2023, November 17). *Data privacy regulations and database compliance: An overview*. Elnion. [https://elnion.com/2023/11/17/data-privacy-regulations-and-database-compliance-an-overview/](https://elnion.com/2023/11/17/data-privacy-regulations-and-database-compliance-an-overview/)
+>
+> **Saved via:** CS-590 Module One required reading. Summary written from the article text.
+
+## TL;DR
+
+Mullins defines regulatory compliance as following the laws and rules that apply to your business, then surveys GDPR, CCPA, HIPAA, PIPEDA, and COPPA. He lists where those laws meet database management, from encryption and access control to auditing, and ends with best practices like collaboration between database teams and compliance analysts.
+
+## What regulatory compliance means
+
+"Regulatory" refers to "governmental and business rules and laws," which can be specific to an industry, country, or jurisdiction. "Compliance" means following those directives in your business operations. At a high level, he says, it's "simply following the law."
+
+## The regulatory landscape
+
+- **GDPR** (European Union): strict controls on processing and storing personal data. Compliance involves consent management, data subject rights, and breach reporting.
+- **CCPA** (California): rights for California residents over their personal information. Compliance includes transparency, opt-out mechanisms, and data access requests.
+- **HIPAA** (United States): regulates handling of healthcare data with strict security and privacy standards. The article lists HIPAA twice. The second entry says providers must protect health information "even to the point of being able to document everyone who even so much as looked at their information," and may need to answer questions like "When were patient records accessed during off hours and by whom?"
+- **PIPEDA** (Canada): focuses on collecting and using personal information, with emphasis on informed consent and accountability.
+- **COPPA** (United States): protects children's online privacy and requires verifiable parental consent to collect data from children under 13.
+
+## Where privacy and database management meet
+
+- **Data encryption:** in transit and at rest, "a fundamental requirement of most regulations."
+- **Access control:** restricting who can view, edit, and delete data.
+- **Consent management:** many regulations require explicit consent to collect and use data.
+- **Data retention policies:** retention and deletion rules that keep data from being held longer than necessary.
+- **Data subject rights:** people can often access, correct, or erase their data, so databases should handle those requests efficiently.
+- **Breach reporting:** fast, accurate reporting to comply and limit damage.
+- **Database auditing:** monitoring access to and changes in selected database objects and keeping a detailed record that can trigger actions and be analyzed later.
+
+## Best practices
+
+Mullins says application development, DBA, and data architecture teams aren't directly responsible for overseeing the regulations, but they are responsible for working with the analysts who oversee compliance so the right controls get deployed.
+
+- **Fostering collaboration** between business users, IT, and legal, which is hard because those groups "rarely communicate collectively."
+- **Data mapping:** knowing where sensitive data lives.
+- **Regular auditing** to check compliance and find improvements.
+- **Staff training** on privacy regulations.
+- **Data minimization:** collecting only what's needed for business purposes.
+- **Privacy by design:** building privacy in from the start, not as an afterthought.
+- **Metadata management:** metadata describes data (type, length, description, and so on), and without it you can't match your business data to the regulations that govern how it's used and protected.
+- Mullins closes by saying regulatory compliance is an imperative for organizations "to not only meet legal requirements but also to build trust with their customers and safeguard their valuable data assets."
+
+## Key terms
+
+- **Regulatory compliance:** following the laws and rules that apply to your operations.
+- **Data subject rights:** rights that regulations often grant individuals to access, correct, or erase their data.
+- **Database auditing:** recording access to and changes in database objects.
+- **Data minimization:** collecting only the data needed.
+- **Privacy by design:** planning for privacy from the start of a system.
+- **Metadata:** data that describes other data.
+
+## Reflection questions
+
+**How do GDPR and HIPAA influence how data is structured and secured?**
+Mullins says GDPR requires strict controls on processing and storing personal data, and compliance involves consent management, data subject rights, and breach reporting. HIPAA says providers "must protect individual's health care information, even to the point of being able to document everyone who even so much as looked at their information." Mullins doesn't say directly how GDPR or HIPAA change how data is structured, but he lists consent management, data subject rights, and database auditing as places where privacy rules meet database management, which suggests databases that can record consent, handle access, correction, and erasure requests, and keep detailed audit records. He also lists encryption and access control as core protections.
+
+**What are the most important compliance features a database should support?**
+From his list of where privacy and databases meet: encryption in transit and at rest, access control over viewing, editing, and deleting, consent management, retention and deletion policies, efficient handling of data subject requests, breach reporting, and database auditing with detailed records. His best practices add data mapping and metadata, so the organization knows where sensitive data is and which rules apply to it.
+
+## References
+
+Mullins, C. (2023, November 17). *Data privacy regulations and database compliance: An overview*. Elnion. https://elnion.com/2023/11/17/data-privacy-regulations-and-database-compliance-an-overview/
